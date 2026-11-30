@@ -1,0 +1,936 @@
+[
+  {
+    "visual_cluster_id": "VC_000001",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\fakenewsnet\\fakenewsnet\\images\\FNN_000049.jpg",
+    "p_hash": "9c38e30ff1f01ee0",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "fakenewsnet"
+    ],
+    "members": [
+      {
+        "sample_id": "FNN_000049",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "FNN_000058",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000002",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\fakenewsnet\\fakenewsnet\\images\\FNN_000051.jpg",
+    "p_hash": "97b534b483c37c58",
+    "size": 5,
+    "fake_ratio": 0.2,
+    "sources": [
+      "fakenewsnet"
+    ],
+    "members": [
+      {
+        "sample_id": "FNN_000051",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "FNN_000076",
+        "hamming_dist": 2
+      },
+      {
+        "sample_id": "FNN_000078",
+        "hamming_dist": 4
+      },
+      {
+        "sample_id": "FNN_000081",
+        "hamming_dist": 4
+      },
+      {
+        "sample_id": "FNN_000209",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000003",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\fakenewsnet\\fakenewsnet\\images\\FNN_000059.jpg",
+    "p_hash": "9c6c66333999cccc",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "fakenewsnet",
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "FNN_000059",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_001645",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000004",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\fakenewsnet\\fakenewsnet\\images\\FNN_000066.jpg",
+    "p_hash": "cc3331c663cc66ec",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "fakenewsnet",
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "FNN_000066",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_007490",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000005",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\fakenewsnet\\fakenewsnet\\images\\FNN_000145.jpg",
+    "p_hash": "b399cc263399336c",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "fakenewsnet"
+    ],
+    "members": [
+      {
+        "sample_id": "FNN_000145",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "FNN_000165",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000006",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000003.jpg",
+    "p_hash": "c0d03f2bc0d43f6b",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000003",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_003521",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000007",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000149.jpg",
+    "p_hash": "f98452286779279e",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000149",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_009118",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000008",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000293.jpg",
+    "p_hash": "a9943acbd312b9cc",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000293",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_003975",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000009",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000333.jpg",
+    "p_hash": "b215597a5d155a35",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000333",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_001334",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000010",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000380.jpg",
+    "p_hash": "b691c8cf511fe8a2",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000380",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_005721",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000011",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000553.jpg",
+    "p_hash": "8f88bc24c6cf5897",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000553",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006549",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000012",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000623.jpg",
+    "p_hash": "b535f276854a9923",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000623",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_002883",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000013",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000626.jpg",
+    "p_hash": "f132e6c89e859939",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000626",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_002528",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000014",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000712.jpg",
+    "p_hash": "b292327e4e27e58c",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000712",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_008111",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000015",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000909.jpg",
+    "p_hash": "852d2de3aa2ccd2b",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000909",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_002758",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000016",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_000918.jpg",
+    "p_hash": "af70e0a692afa6b0",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_000918",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_005941",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000017",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_001155.jpg",
+    "p_hash": "ddd8e5da4d351a04",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_001155",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006201",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000018",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_001450.jpg",
+    "p_hash": "d3153839d27b7c22",
+    "size": 3,
+    "fake_ratio": 0.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_001450",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006235",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006892",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000019",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_001486.jpg",
+    "p_hash": "9b4ca042e93cdebc",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_001486",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_007777",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000020",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_001506.jpg",
+    "p_hash": "e59096775a4a274e",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_001506",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_004827",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000021",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_001660.jpg",
+    "p_hash": "c93336cc67cc9833",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_001660",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_003994",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000022",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_001705.jpg",
+    "p_hash": "f61b34a4244bc6fc",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_001705",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_004392",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000023",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_001880.jpg",
+    "p_hash": "ea05974a6c5b23b5",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_001880",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006234",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000024",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_002251.jpg",
+    "p_hash": "95086b5636d681fd",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_002251",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_003702",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000025",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_002332.jpg",
+    "p_hash": "e9e2899bc49199dc",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_002332",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_007398",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000026",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_002361.jpg",
+    "p_hash": "e59318cc633ccea5",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_002361",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006855",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000027",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_002577.jpg",
+    "p_hash": "b0b84cc7c34cd4ee",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_002577",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_003277",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000028",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_002668.jpg",
+    "p_hash": "0000000000000000",
+    "size": 4,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_002668",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_002963",
+        "hamming_dist": 1
+      },
+      {
+        "sample_id": "REDDIT_008583",
+        "hamming_dist": 1
+      },
+      {
+        "sample_id": "REDDIT_008961",
+        "hamming_dist": 1
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000029",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_002861.jpg",
+    "p_hash": "94d975db87cec009",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_002861",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_008345",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000030",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003062.jpg",
+    "p_hash": "95119dec1b9de44a",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003062",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_005508",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000031",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003107.jpg",
+    "p_hash": "ff00f07bd0c10ea7",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003107",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_008717",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000032",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003301.jpg",
+    "p_hash": "d11bc9e56a64b15a",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003301",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_004604",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000033",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003342.jpg",
+    "p_hash": "9cfbe2940b0b53c5",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003342",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006464",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000034",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003528.jpg",
+    "p_hash": "d0d5d71e344342ed",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003528",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_008197",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000035",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003689.jpg",
+    "p_hash": "91444f38c2af78cf",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003689",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_009348",
+        "hamming_dist": 0
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000036",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003728.jpg",
+    "p_hash": "bf9b907820548f8f",
+    "size": 2,
+    "fake_ratio": 0.5,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003728",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_009339",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000037",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_003881.jpg",
+    "p_hash": "ca35364ec1ce8eb1",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_003881",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_004760",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000038",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_004068.jpg",
+    "p_hash": "eb33166e25425e59",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_004068",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_005672",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000039",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_004787.jpg",
+    "p_hash": "913636c32e73874b",
+    "size": 3,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_004787",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_005214",
+        "hamming_dist": 6
+      },
+      {
+        "sample_id": "REDDIT_008810",
+        "hamming_dist": 6
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000040",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_004987.jpg",
+    "p_hash": "dea791466d196c49",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_004987",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006613",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000041",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_005286.jpg",
+    "p_hash": "ee2691996e463939",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_005286",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_008020",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000042",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_005620.jpg",
+    "p_hash": "d02f2fd03b2fd0b0",
+    "size": 2,
+    "fake_ratio": 0.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_005620",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_005836",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000043",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_006012.jpg",
+    "p_hash": "85b2f47f8f03609c",
+    "size": 3,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_006012",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_006420",
+        "hamming_dist": 8
+      },
+      {
+        "sample_id": "REDDIT_008349",
+        "hamming_dist": 4
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000044",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_006541.jpg",
+    "p_hash": "a52d5a52cd659ca3",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_006541",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_007856",
+        "hamming_dist": 2
+      }
+    ]
+  },
+  {
+    "visual_cluster_id": "VC_000045",
+    "rep_image_path": "D:\\数据\\data\\raw_unpacked\\reddit\\reddit\\images\\REDDIT_008234.jpg",
+    "p_hash": "ebf2f1b1070730f0",
+    "size": 2,
+    "fake_ratio": 1.0,
+    "sources": [
+      "reddit"
+    ],
+    "members": [
+      {
+        "sample_id": "REDDIT_008234",
+        "hamming_dist": 0
+      },
+      {
+        "sample_id": "REDDIT_008992",
+        "hamming_dist": 2
+      }
+    ]
+  }
+]
